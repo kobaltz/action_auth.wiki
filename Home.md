@@ -1,0 +1,1 @@
+Some things may not be clear when using this gem and the purpose of the Wiki pages is to provide some solutions to this.
